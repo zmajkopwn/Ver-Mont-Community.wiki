@@ -1,0 +1,105 @@
+#+TITLE: Knjiga Gljiva — Terenski Priručnik
+#+DESCRIPTION: RP enciklopedija gljiva na serveru
+
+* 🍄 Knjiga gljiva — Terenski priručnik sakupljača
+U divljini se mogu pronaći različite vrste gljiva, od lekovitih i jestivih pa sve do opasnih i smrtonosnih.
+Svaka gljiva ima svoju vrednost na tržištu, kao i specifične efekte pri konzumiranju.
+Iskusni sakupljači uvek pažljivo procenjuju rizik pre nego što odluče da je upotrebe ili prodaju.
+
+--------------------------------------------------
+
+* 🟡 Zlatna pečurka (Legendary)
+Retka gljiva zlatnog sjaja koju pronalaze samo najiskusniji sakupljači.
+Smatra se prirodnim eliksirom zbog svojih izuzetnih regenerativnih svojstava.
+
+- Boja: Zlatna
+- Efekat: Obnavlja HP na maksimum
+- Raritet: Najređa vrsta gljive
+- Cena na pijaci: $1000 - $2000
+
+--------------------------------------------------
+
+* 🟢 Šampinjon (Common)
+Najtraženija jestiva gljiva na tržištu zbog svoje široke primene u preradi hrane.
+Restorani, posebno pizza kuhinje i jeftiniji restorani, redovno je otkupljuju.
+
+- Efekat: +20 HP pri konzumiranju
+- Upotreba: Prerada hrane i restorani
+- Cena na pijaci: $75 - $150
+
+--------------------------------------------------
+
+* ⚪ Livadska pečurka (Uncommon)
+Često rasprostranjena gljiva bele boje sa sivkastim linijama i tačkama po klobuku.
+Smatra se kvalitetnom jestivom gljivom i često se koristi u skupljim obrocima.
+
+- Izgled: Bela sa sivkastim linijama i tačkama
+- Efekat: +25 HP pri konzumiranju
+- Upotreba: Restorani i skuplja jela
+- Cena na pijaci: $100 - $200
+
+--------------------------------------------------
+
+* 🔴 Muhara (Dangerous)
+Prepoznatljiva crvena gljiva sa vrlo nepredvidivim dejstvom.
+Može imati koristan ili izrazito štetan efekat po organizam.
+
+- Boja: Crvena
+- Pozitivan efekat: Puni pancir do maksimuma
+- Negativan efekat: Trovanje (80% šanse)
+- Upgrade sistem: /upgrade drugaddict smanjuje šansu trovanja za 7% po levelu
+- Rizik na max levelu: ~10% šanse za trovanje
+- Cena na pijaci: $750 - $1500
+
+--------------------------------------------------
+
+* 🟢 Zelena pupavka (Deadly)
+Belo-zelenkasta i izuzetno otrovna gljiva.
+Važi za jednu od najopasnijih gljiva u prirodi i gotovo uvek izaziva trovanje.
+
+- Izgled: Belo-zelenkasta
+- Efekat: Gotovo sigurno trovanje
+- Šansa da izbegnete trovanje: 0.0001% (uz moguć full pancir)
+
+--------------------------------------------------
+
+* 🔵 Sivi smrčak (Rare)
+Premium kulinarska gljiva sive boje sa svetlim stablom.
+Izuzetno cenjena u luksuznim restoranima i skupim jelima zbog svog kvaliteta i ukusa.
+
+- Boja: Siva sa svetlim stablom
+- Efekat: +30 HP pri konzumiranju
+- Upotreba: Luksuzna jela i restorani
+- Cena na pijaci: $250 - $350
+
+--------------------------------------------------
+
+* ☠️ Trovanje
+Trovanje je ozbiljno stanje koje nastaje konzumiranjem opasnih ili otrovnih gljiva.
+
+Simptomi:
+- Halucinacije
+- Vrtoglavica
+- Gubitak 5 HP na svakih 5 sekundi
+
+Lečenje:
+- Konzumiranje mleka
+- Lečenje od strane bolničara
+
+--------------------------------------------------
+
+* 🔪 Postupak branja gljiva
+Za branje gljiva neophodan je nož.
+
+Nož se može:
+- Kupiti u prodavnici oružja
+- Nabaviti na ilegalnim lokacijama
+
+Pravilna procedura:
+1. Pažljivo iseći gljivu pri dnu stabla
+2. Ne oštetiti klobuk
+3. Spakovati gljivu u ranac
+4. Transportovati do pijace, restorana ili lične upotrebe
+
+Napomena:
+Neiskusno konzumiranje nepoznatih gljiva može dovesti do ozbiljnih zdravstvenih posledica po karakter.
